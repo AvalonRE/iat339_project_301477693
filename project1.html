@@ -3,94 +3,113 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>John Lew | Portfolio</title>
-
-    <link href="css/home.css" rel="stylesheet" />
+    <title>John Lew | Prosopagnosia</title>
+    <link href="css/project.css" rel="stylesheet" />
   </head>
 
   <body>
     <header>
-      <a href="#" class="name">John Lew</a>
+      <a href="index.html" class="name">John Lew</a>
 
       <nav class="button-nav-container">
-        <a href="#" class="button-nav-selected">Home</a>
-        <a href="#project1-container" class="button-nav">Project 1</a>
-        <a href="#project2-container" class="button-nav">Project 2</a>
-        <a href="#footer" class="button-nav">Contact</a>
+        <a href="index.html" class="button-nav">Home</a>
+        <a href="project1.html" class="button-nav-selected">Project 1</a>
+        <a href="project2.html" class="button-nav">Project 2</a>
+        <a href="bio.html" class="button-nav">Contact</a>
       </nav>
     </header>
 
     <main>
-      <section>
-        <h1>Prospagnosia</h1>
+      <section class="project-container" id="project1-container">
+        <div class="project-info">
+          <h1>Prosopagnosia</h1>
 
-        <p>
-          <br />
-          Time: 4 Weeks - Started in March 2026 <br />
-          Team: John (Coder & Sound Design), Tiffany (2D artist), Linqi (Artist
-          & Animator) <br />
-          Coding Language: C# <br />
-          Game Engine: Unity <br />
-          <br />
-          In IAT 312 Foundations of Game Design, I was involved with two other
-          students in creating a game that had the following features: A
-          narrative story, foldback mechanic, and a complete gameplay. This was
-          part of project two where we were given permission to use any desired
-          game engine in a 4 week period. We decided to use Unity for its easier
-          learning curve compared to unreal engine. Given the 4 week deadline
-          and a small team of 3, our team conducted a meeting through Discord to
-          propose a game setting of a haunted house called Prosopagnosia. We
-          then used FIGMA to plan the layout for the house before we later began
-          with a simple setting and gameplay to balance the time and desire to
-          create a visually appealing game. I was tasked with coding the
-          movement, camera, and interactions with the character, and lighting.
-          As the project was done through unity, all coding has to be done
-          through C#. One of the difficulties we experience was our inexperience
-          with Unity's C# language, thus we allocated weekends to learn the
-          language using Unity’s coding tutorials and sources on YouTube. I
-          created a playable character that was capable of controlling its
-          camera, running speed, movement, and interaction with objects. WIth
-          the provided animation assets from Linqi, I used scripts to enable
-          door interactions, item pick ups, cutscenes, and character inventory.
-          One of the difficult tasks was coding interaction and cutscene
-          conditions in the game. I used a hash table which uses key-value so
-          the character can have an inventory system that checks if the player
-          has a key for a locked item using “.ContainsKey “ and it opens the
-          respective door as part of the value. I then handled the lighting and
-          sfx which led to a game with a complete atmospheric and narrative
-          haunted house along with conditions to beat the game. Players had to
-          find items and collect all the necessary pieces to complete the ritual
-          to finish the game. Future refinements would involve more possible
-          player interactions and further refining C# knowledge and lead to
-          possible AI enemy behaviors.
-        </p>
+          <p>
+            A narrative-driven 3D mystery puzzle game set in a haunted house,
+            developed using Unity and C#.
+          </p>
+        </div>
+
+        <div class="project-image">
+          <img src="img/gameSS.png" alt="Prosopagnosia gameplay" />
+        </div>
       </section>
 
-      <section class="projects-container">
-        <section class="project1-container" id="project1-container">
-          <div class="project1-image">
-            <img src="img/gameSS.png" alt="Prosopagnosia gameplay" />
-          </div>
-        </section>
+      <section class="project-overview">
+        <div class="project-overview-info">
+          <h2>Project Overview</h2>
+          <p>
+            In IAT 312 Foundations of Game Design, I was involved with two other
+            students in creating a game that had the following features: A
+            narrative story, foldback mechanic, and a complete gameplay. This
+            was part of project two where we were given permission to use any
+            desired game engine in a 4 week period. We decided to use Unity for
+            its easier learning curve compared to unreal engine. Given the 4
+            week deadline and a small team of 3, our team conducted a meeting
+            through Discord to propose a game setting of a haunted house called
+            Prosopagnosia. We then used FIGMA to plan the layout for the house
+            before we later began with a simple setting and gameplay to balance
+            the time and desire to create a visually appealing game. I was
+            tasked with coding the movement, camera, and interactions with the
+            character, and lighting. As the project was done through unity, all
+            coding has to be done through C#. One of the difficulties we
+            experience was our inexperience with Unity's C# language, thus we
+            allocated weekends to learn the language using Unity’s coding
+            tutorials and sources on YouTube. I created a playable character
+            that was capable of controlling its camera, running speed, movement,
+            and interaction with objects. WIth the provided animation assets
+            from Linqi, I used scripts to enable door interactions, item pick
+            ups, cutscenes, and character inventory. One of the difficult tasks
+            was coding interaction and cutscene conditions in the game. I used a
+            hash table which uses key-value so the character can have an
+            inventory system that checks if the player has a key for a locked
+            item using “.ContainsKey “ and it opens the respective door as part
+            of the value. I then handled the lighting and sfx which led to a
+            game with a complete atmospheric and narrative haunted house along
+            with conditions to beat the game. Players had to find items and
+            collect all the necessary pieces to complete the ritual to finish
+            the game.
+          </p>
+        </div>
+
+        <div class="project-details">
+          <h3>Project Details</h3>
+
+          <p>Time: 4 Weeks – March 2026</p>
+          <p>Team: John, Tiffany, Linqi</p>
+          <p>My Role: Programming & Sound Design</p>
+          <p>Programming Language: C#</p>
+          <p>Game Engine: Unity</p>
+        </div>
+      </section>
+
+      <section class="project-gallery">
+        <h2>Gallery</h2>
+
+        <div class="project-gallery-image">
+          <img src="img/gameSS.png" alt="Prosopagnosia gameplay screenshot" />
+        </div>
+        <div class="project-gallery-image">
+          <img src="img/figmaImg.png" alt="Figma of the layout design" />
+        </div>
       </section>
     </main>
-
     <footer id="footer">
       <div class="footer-container">
         <div class="footer-navigation">
           <h3>Style-guide</h3>
           <a href="Template.html">Stylesheet</a>
         </div>
+
         <div class="footer-navigation">
           <h3>Navigate</h3>
-          <a href="#">Home</a>
-          <a href="#project1-container">Project 1</a>
-          <a href="#project2-container">Project 2</a>
+          <a href="project1.html">Project 1</a>
+          <a href="project2.html">Project 2</a>
         </div>
 
         <div class="footer-contact">
           <h3>Contact</h3>
-          <a href="mailto:your@email.com">jla1030@sfu.ca</a>
+          <a href="mailto:jla1030@sfu.ca">jla1030@sfu.ca</a>
           <a href="https://github.com/AvalonRE">GitHub: AvalonRE</a>
         </div>
       </div>

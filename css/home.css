@@ -1,17 +1,12 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap");
 
 html {
   scroll-behavior: smooth;
 }
 
-* {
-  box-sizing: border-box;
-}
-
 body {
   margin: 0;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   color: white;
   background-color: #0e0e0e;
 }
@@ -67,7 +62,7 @@ header {
 
 .button-nav:hover,
 .button-nav:focus {
-  background-color: #3815FF;
+  background-color: #3815ff;
   box-shadow: 0 3px #14046e;
   transform: translateY(-2px);
 }
@@ -156,7 +151,7 @@ header {
   border: none;
   box-shadow: none;
   transition: 200ms;
-border-radius: 1rem;
+  border-radius: 1rem;
   border: 0.3rem solid #181818;
   box-shadow: 0 0 10px #181818;
   transition: 200ms;
@@ -164,8 +159,8 @@ border-radius: 1rem;
 
 .project1-image img:hover,
 .project2-image img:hover {
-  border: 0.3rem solid #3815FF;
-  box-shadow: 0 0 10px #3815FF;
+  border: 0.3rem solid #3815ff;
+  box-shadow: 0 0 10px #3815ff;
 }
 
 .button {
@@ -174,15 +169,15 @@ border-radius: 1rem;
   font-weight: 400;
   padding: 0.35rem 1.2rem;
   color: white;
-  border: 1px solid #3815FF;
+  border: 1px solid #3815ff;
   border-radius: 5rem;
   transition: 200ms;
 }
 
 .button:hover,
 .button:focus {
-  background-color: #3815FF;
-  box-shadow: 0 0 10px #3815FF;
+  background-color: #3815ff;
+  box-shadow: 0 0 10px #3815ff;
 }
 
 #project1-details,
@@ -195,7 +190,7 @@ border-radius: 1rem;
 
 #project1-details h2,
 #project2-details h2 {
-  color: #3815FF;
+  color: #3815ff;
   font-weight: 500;
 }
 
@@ -243,11 +238,10 @@ footer {
 
 .footer-navigation a:hover,
 .footer-contact a:hover {
-  color: #3815FF;
+  color: #3815ff;
 }
 
 @media (max-width: 650px) {
-
   header {
     flex-direction: column;
     gap: 1.5rem;
@@ -265,25 +259,25 @@ footer {
     font-size: 0.7rem;
   }
 
-.about-me{
-  max-width: 750px;
-  margin: 0 auto;
-  text-align: center;
-  padding: 7rem 2rem 5rem;
-}
+  .about-me {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 7rem 2rem 5rem;
+  }
 
-.about-me h1 {
-  font-size: 2rem;
-  font-weight: 400;
-  margin-bottom: 1.5rem;
-}
+  .about-me h1 {
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+  }
 
-.about-me p {
-  font-size: 1rem;
-  font-weight: 300;
-  line-height: 1.8;
-  color: #bdbdbd;
-}
+  .about-me p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #bdbdbd;
+  }
   .project1-container,
   .project2-container {
     grid-template-columns: 1fr;
@@ -315,5 +309,4 @@ footer {
     justify-content: space-between;
     gap: 1rem;
   }
-
 }
