@@ -12,7 +12,7 @@ body {
   margin: 0;
   font-family: "Inter", sans-serif;
   color: white;
-  background-color: #0e0e0e;
+  background-color: #070707;
 }
 
 a {
@@ -109,7 +109,7 @@ header {
 }
 
 .about-me-content p {
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 300;
   line-height: 1.8;
   color: #d0d0d0;
@@ -318,13 +318,21 @@ footer {
 
   .project1-container,
   .project2-container {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 1rem;
+    align-items: stretch;
   }
 
   .project1-image,
   .project2-image {
+    order: 1;
     height: 200px;
+  }
+
+  .project1-info,
+  .project2-info {
+    order: 2;
   }
 
   .additional-projects-container {

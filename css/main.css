@@ -196,7 +196,7 @@ input:focus, input:hover {
   padding: 0rem;
 }
 
-.black{
+.black {
   padding: 1rem;
   max-width: 1rem;
   max-height: 1rem;
@@ -205,7 +205,7 @@ input:focus, input:hover {
   margin-bottom: 0.5rem;
 }
 
-.blue{
+.blue {
   padding: 1rem;
   max-width: 1rem;
   max-height: 1rem;
@@ -214,7 +214,7 @@ input:focus, input:hover {
   margin-bottom: 0.5rem;
 }
 
-.white{
+.white {
   padding: 1rem;
   max-width: 1rem;
   max-height: 1rem;
