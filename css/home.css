@@ -41,13 +41,14 @@ header {
   padding: 0.4rem 0.8rem;
   border: 1px solid #292929;
   border-radius: 4rem;
-  background-color: rgba(39, 39, 39, 0.25);
+  background-color: rgba(20, 20, 20, 0.85);
   box-shadow: 0 4px 11px rgba(101, 101, 101, 0.15);
-  position: absolute;
+
+  position: fixed;
+  top: 1rem;
   left: 50%;
   transform: translateX(-50%);
 }
-
 .button-nav {
   font-size: 0.8rem;
   font-weight: 300;
@@ -72,16 +73,41 @@ header {
 }
 
 .about-me {
-  padding: 4rem 2rem;
+  width: 100%;
+  max-width: 1500px;
+  margin: 3rem auto 6rem;
+  padding: 2rem 4%;
+  display: grid;
+  grid-template-columns: 0.8fr 1.7fr;
+  gap: 3rem;
+  align-items: center;
 }
 
-.about-me-image {
-  position: relative;
-  max-width: 1100px;
-  height: 450px;
-  margin: 0 auto;
-  overflow: hidden;
-  border-radius: 1rem;
+.about-me-content {
+  position: static;
+  transform: none;
+  max-width: 500px;
+  padding: 0;
+}
+
+.about-me-content h1 {
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  margin: 0 0 2rem;
+  color: white;
+}
+
+.about-me-content p {
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: #bdbdbd;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
 }
 
 .about-me-image img {
@@ -89,31 +115,9 @@ header {
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-.about-me-content {
-  position: absolute;
-  top: 50%;
-  left: 8%;
-  transform: translateY(-50%);
-  max-width: 500px;
-  padding: 2rem;
-  background-color: rgba(14, 14, 14, 0.7);
+  border: none;
   border-radius: 0.5rem;
-}
-
-.about-me-content h1 {
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 400;
-  margin: 0 0 1rem;
-}
-
-.about-me-content p {
-  font-size: 1rem;
-  font-weight: 300;
-  line-height: 1.8;
-  color: #d0d0d0;
-  margin: 0;
+  box-shadow: 0 0 65px #755dff;
 }
 
 .projects-container {
@@ -136,21 +140,21 @@ header {
 
 .project1-info h2,
 .project2-info h2 {
-  font-size: 1rem;
+  font-size: 1.5rem;
   font-weight: 600;
   margin: 0;
 }
 
 .project1-info h3,
 .project2-info h3 {
-  font-size: 0.95rem;
+  font-size: 1.3rem;
   font-weight: 400;
   margin: 0.2rem 0 0.5rem;
 }
 
 .project1-info p,
 .project2-info p {
-  font-size: 0.7rem;
+  font-size: 1rem;
   font-weight: 300;
   line-height: 1.5;
   color: #bdbdbd;
@@ -199,8 +203,8 @@ header {
 
 .button {
   display: inline-block;
-  font-size: 0.65rem;
-  font-weight: 400;
+  font-size: 1rem;
+  font-weight: 600;
   padding: 0.35rem 1.2rem;
   color: white;
   border: 1px solid #3815ff;
@@ -294,26 +298,27 @@ footer {
   }
 
   .about-me {
-    padding: 2rem 1rem;
-  }
-
-  .about-me-image {
-    height: 400px;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem 1.5rem;
+    margin: 1rem auto 3rem;
   }
 
   .about-me-content {
-    left: 5%;
-    right: 5%;
-    max-width: none;
-    padding: 1.2rem;
+    max-width: 600px;
   }
 
   .about-me-content h1 {
-    font-size: 2rem;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
   }
 
   .about-me-content p {
-    font-size: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .about-me-image {
+    height: 250px;
   }
 
   .project1-container,
